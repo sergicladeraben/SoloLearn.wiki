@@ -17,3 +17,5 @@
 
 # Reto guanyat 2.
 <a href="https://gyazo.com/72607f1f1a6a018e11e935fbab930b62"><img src="https://i.gyazo.com/72607f1f1a6a018e11e935fbab930b62.png" alt="Image from Gyazo" width="300.8"/></a>
+### Preguntes 2
+<a href="https://gyazo.com/510325cf2b355a051d1a42e942ab7ab6"><img src="https://i.gyazo.com/510325cf2b355a051d1a42e942ab7ab6.png" alt="Image from Gyazo" width="300"/></a> <a href="https://gyazo.com/9412959ecde3d435e8f3d05d820a534a"><img src="https://i.gyazo.com/9412959ecde3d435e8f3d05d820a534a.png" alt="Image from Gyazo" width="300"/></a> <a href="https://gyazo.com/90e10749db3752a8bbc331b000158598"><img src="https://i.gyazo.com/90e10749db3752a8bbc331b000158598.png" alt="Image from Gyazo" width="300"/></a> <a href="https://gyazo.com/120653c381358d75345cfccc8ac2aa17"><img src="https://i.gyazo.com/120653c381358d75345cfccc8ac2aa17.png" alt="Image from Gyazo" width="300"/></a> <a href="https://gyazo.com/f11b69ac6e70b386885a79a0837229e8"><img src="https://i.gyazo.com/f11b69ac6e70b386885a79a0837229e8.png" alt="Image from Gyazo" width="300"/></a>
