@@ -1,4 +1,7 @@
 # Perfil
-https://gyazo.com/fe061168e0e9cd192da4a5aa147a229a
-# Totes les activitats del curs fetes i certificat.
+https://gyazo.com/5995d98a7ee387f47712d17eefcb7880
+# Totes les activitats del curs fetes.
+![](https://gyazo.com/2d9b7cdac8e45dcaa310fc958113a4da)
+# Certificat Java.
+![](https://gyazo.com/f5a15d89ef3874cbb9ac44f9742b45ac)
 
